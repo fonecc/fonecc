@@ -28,19 +28,29 @@ I'm a full-stack developer. I develop my own Web3 and AI products, writing the s
 
 | Product | What it does |
 | --- | --- |
-| 💳 **StableIn Payments** | Connects stablecoin checkout to merchant orders and digital delivery. The example store handles notification retries without issuing a second download entitlement for the same order. |
-| 🛡️ **Agent Wallet Guard** | Lets an owner manage and revoke an agent's payment permissions. Contract checks reject operations under a revoked session, including an operation signed before revocation. |
-| 🏛️ **Aurum RWA** | Supports token issuance and investor workflows. After shared setup, its factory deploys and configures an offering in one transaction and clears its temporary permissions. |
-| 🎵 **Fone MusicFlow** | Handles music usage licenses and contributor payouts. Recovery reconciles a restored database with payments already made onchain. |
-| ⚡ **ChainPunch** | Runs check-in challenges with onchain rewards. Batch allocation and individual withdrawals keep a blocked recipient from holding up other members' payouts. |
-| 🔐 **Fone ProofDesk** | Delivers encrypted advisory reports. Buyers can reopen a report in another browser using the matching reading-key backup and password. |
-| 🎫 **NOVA Membership** | Manages membership passes and rewards. Operators can simulate rule drafts, submit them to a separate reviewer account and retain previous versions after publishing changes. |
+| 💳 **[StableIn Payments](https://fone.cc/products/stablein-payments/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=stablein-payments)** | Connects stablecoin checkout to merchant orders and digital delivery. The example store handles notification retries without issuing a second download entitlement for the same order. |
+| 🛡️ **[Agent Wallet Guard](https://fone.cc/products/agent-wallet-guard/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=agent-wallet-guard)** | Lets an owner manage and revoke an agent's payment permissions. Contract checks reject operations under a revoked session, including an operation signed before revocation. |
+| 🏛️ **[Aurum RWA](https://fone.cc/products/aurum-rwa/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=aurum-rwa)** | Supports token issuance and investor workflows. After shared setup, its factory deploys and configures an offering in one transaction and clears its temporary permissions. |
+| 🎵 **[Fone MusicFlow](https://fone.cc/products/musicflow/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=musicflow)** | Handles music usage licenses and contributor payouts. Recovery reconciles a restored database with payments already made onchain. |
+| ⚡ **[ChainPunch](https://fone.cc/products/chainpunch/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=chainpunch)** | Runs check-in challenges with onchain rewards. Batch allocation and individual withdrawals keep a blocked recipient from holding up other members' payouts. |
+| 🔐 **[Fone ProofDesk](https://fone.cc/products/proofdesk/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=proofdesk)** | Delivers encrypted advisory reports. Buyers can reopen a report in another browser using the matching reading-key backup and password. |
+| 🎫 **[NOVA Membership](https://fone.cc/products/nova-membership/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=nova-membership)** | Manages membership passes and rewards. Operators can simulate rule drafts, submit them to a separate reviewer account and retain previous versions after publishing changes. |
 
 These workflows are implemented, and I can walk through them in local demos with test assets. MusicFlow uses fixed sample audio in its demo. Agent Wallet Guard uses a Node agent under an existing policy; revoking permission leaves completed payments unchanged. Deployment to a customer's environment needs its own configuration and validation.
 
 For a product demo, purchase enquiry or custom integration, tell me what you need on [LinkedIn](https://www.linkedin.com/in/fonecc/) or [Telegram](https://t.me/fonecc). A short text description is enough to start.
 
 I share product walkthroughs and engineering notes on [X](https://x.com/0xFone). My other repositories include learning exercises and forks. Upstream components and my own changes are identified in the relevant project documentation.
+
+## Run an engineering example
+
+Start with the [Idempotent Order API Lab](https://github.com/fonecc/idempotent-order-api-lab). It reproduces lost responses, concurrent retries and idempotency conflicts using Python and SQLite. The repository includes seven tests and commands for running the example locally.
+
+Follow the [step-by-step tutorial](https://fone.cc/insights/python-sqlite-idempotent-order-api/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=order_api_tutorial) alongside the code.
+
+## Product walkthroughs
+
+Watch the [product demos on YouTube](https://www.youtube.com/@fone_cc), or browse the [full product catalog](https://fone.cc/products/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=product_catalog) for workflows, screenshots and integration options.
 
 <details>
 <summary><b>🇨🇳 中文介绍 (Chinese Overview) - 点击展开</b></summary><br>
