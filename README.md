@@ -48,6 +48,10 @@ Start with the [Idempotent Order API Lab](https://github.com/fonecc/idempotent-o
 
 Follow the [step-by-step tutorial](https://fone.cc/insights/python-sqlite-idempotent-order-api/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=order_api_tutorial) alongside the code.
 
+## Document review worksheet
+
+[Copy the worksheet](document-review-worksheet.md) to check page highlights, keyboard review, and whether approvals stay tied to the exact document revision.
+
 ## Product walkthroughs
 
 Watch the [product demos on YouTube](https://www.youtube.com/@fone_cc), or browse the [full product catalog](https://fone.cc/products/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=product_catalog) for workflows, screenshots and integration options.
