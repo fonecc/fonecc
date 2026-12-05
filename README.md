@@ -30,11 +30,12 @@ Runnable code extracted from real Web3, payment, and AI agent workflows:
 
 | Repository | Stack | Focus |
 | --- | --- | --- |
+| **[Solidity-Guide](https://github.com/fonecc/Solidity-Guide)** | Solidity · Foundry | 50-lesson hands-on Solidity & Foundry curriculum with 50 runnable `forge test` projects ([online guide](https://fone.cc/guides/solidity/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261205&utm_content=solidity_guide)). |
 | **[erc4337-agent-wallet-guardrails](https://github.com/fonecc/erc4337-agent-wallet-guardrails)** | Solidity · Foundry | ERC-4337 reference patterns for bounded AI agent wallet permissions and on-chain payment guardrails. |
 | **[stablecoin-webhook-idempotency-starter](https://github.com/fonecc/stablecoin-webhook-idempotency-starter)** | Node.js · MySQL | USDC payment webhook starter on EVM: HMAC-SHA256 verification and idempotent order fulfillment state machine. |
 | **[solana-spl-batch-transfer-starter](https://github.com/fonecc/solana-spl-batch-transfer-starter)** | TypeScript · Solana | Batch-send SPL tokens with one script: transaction splitting by size/compute units, safe retries, and Devnet finalization check. |
-| **[solana-token-manager](https://github.com/fonecc/solana-token-manager)** | TypeScript · Solana | Hands-on Solana lab covering SPL token creation, metadata/authorities, and Raydium liquidity pools & swaps on Devnet. |
-| **[SolanaAnchorTutorial](https://github.com/fonecc/SolanaAnchorTutorial)** | Rust · TypeScript | From Solidity to Anchor, ERC-20 to SPL Token, Uniswap to Solana DeFi — a practical transition guide. |
+| **[solana-token-manager](https://github.com/fonecc/solana-token-manager)** | TypeScript · Solana | Hands-on Solana lab covering SPL token creation, metadata/authorities, and Raydium pools & swaps on Devnet ([companion guide](https://fone.cc/guides/solana-spl-token-raydium-amm/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261205&utm_content=solana_token_manager)). |
+| **[SolanaAnchorTutorial](https://github.com/fonecc/SolanaAnchorTutorial)** | Rust · TypeScript | From Solidity to Anchor, ERC-20 to SPL Token, Uniswap to Solana DeFi — 27-lesson transition guide ([online guide](https://fone.cc/guides/solana-anchor/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261205&utm_content=solana_anchor)). |
 | **[idempotent-order-api-lab](https://github.com/fonecc/idempotent-order-api-lab)** | Python · SQLite | Reproduces lost responses, concurrent retries, and idempotency conflicts with 7 runnable tests ([step-by-step tutorial](https://fone.cc/insights/python-sqlite-idempotent-order-api/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=order_api_tutorial)). |
 
 ## Products I developed
