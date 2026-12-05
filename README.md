@@ -15,7 +15,7 @@
 
 ## Hi, I'm 0xF1
 
-I'm a full-stack developer. I develop my own Web3 and AI products, writing the smart contracts and backend services as well as the interfaces people use. My stack includes Solidity, Java, TypeScript and React/Next.js.
+I'm a full-stack developer building Web3 and AI products — from Solidity/Solana smart contracts and backend services to production web interfaces. My main stack is Solidity, Java, TypeScript, React/Next.js, and Python.
 
 <p align="center">
   <a href="https://fone.cc"><img src="https://img.shields.io/badge/fone.cc-2563EB?style=flat-square&amp;logoColor=white" alt="fone.cc" /></a>
@@ -23,6 +23,19 @@ I'm a full-stack developer. I develop my own Web3 and AI products, writing the s
   <a href="https://www.linkedin.com/in/fonecc/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMDA3NmIyIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzeiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMS4wNiA0OC43M2gxOC4xMVYxMDdIMjEuMDZ6bTkuMDYtMjlhMTAuNSAxMC41IDAgMTEtMTAuNSAxMC40OSAxMC41IDEwLjUgMCAwMTEwLjUtMTAuNDlNNTAuNTMgNDguNzNoMTcuMzZ2OGguMjRjMi40Mi00LjU4IDguMzItOS40MSAxNy4xMy05LjQxQzEwMy42IDQ3LjI4IDEwNyA1OS4zNSAxMDcgNzV2MzJIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="https://t.me/fonecc"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
 </p>
+
+## Open-Source Starters & Engineering Labs
+
+Runnable code extracted from real Web3, payment, and AI agent workflows:
+
+| Repository | Stack | Focus |
+| --- | --- | --- |
+| **[erc4337-agent-wallet-guardrails](https://github.com/fonecc/erc4337-agent-wallet-guardrails)** | Solidity · Foundry | ERC-4337 reference patterns for bounded AI agent wallet permissions and on-chain payment guardrails. |
+| **[stablecoin-webhook-idempotency-starter](https://github.com/fonecc/stablecoin-webhook-idempotency-starter)** | Node.js · MySQL | USDC payment webhook starter on EVM: HMAC-SHA256 verification and idempotent order fulfillment state machine. |
+| **[solana-spl-batch-transfer-starter](https://github.com/fonecc/solana-spl-batch-transfer-starter)** | TypeScript · Solana | Batch-send SPL tokens with one script: transaction splitting by size/compute units, safe retries, and Devnet finalization check. |
+| **[solana-token-manager](https://github.com/fonecc/solana-token-manager)** | TypeScript · Solana | Hands-on Solana lab covering SPL token creation, metadata/authorities, and Raydium liquidity pools & swaps on Devnet. |
+| **[SolanaAnchorTutorial](https://github.com/fonecc/SolanaAnchorTutorial)** | Rust · TypeScript | From Solidity to Anchor, ERC-20 to SPL Token, Uniswap to Solana DeFi — a practical transition guide. |
+| **[idempotent-order-api-lab](https://github.com/fonecc/idempotent-order-api-lab)** | Python · SQLite | Reproduces lost responses, concurrent retries, and idempotency conflicts with 7 runnable tests ([step-by-step tutorial](https://fone.cc/insights/python-sqlite-idempotent-order-api/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=order_api_tutorial)). |
 
 ## Products I developed
 
@@ -41,12 +54,6 @@ These workflows are implemented, and I can walk through them in local demos with
 For a product demo, purchase enquiry or custom integration, tell me what you need on [LinkedIn](https://www.linkedin.com/in/fonecc/) or [Telegram](https://t.me/fonecc). A short text description is enough to start.
 
 I share product walkthroughs and engineering notes on [X](https://x.com/0xFone). My other repositories include learning exercises and forks. Upstream components and my own changes are identified in the relevant project documentation.
-
-## Run an engineering example
-
-Start with the [Idempotent Order API Lab](https://github.com/fonecc/idempotent-order-api-lab). It reproduces lost responses, concurrent retries and idempotency conflicts using Python and SQLite. The repository includes seven tests and commands for running the example locally.
-
-Follow the [step-by-step tutorial](https://fone.cc/insights/python-sqlite-idempotent-order-api/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261115&utm_content=order_api_tutorial) alongside the code.
 
 ## Document review worksheet
 
