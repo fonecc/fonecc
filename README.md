@@ -24,12 +24,19 @@ I'm a full-stack developer building Web3 and AI products — from Solidity/Solan
   <a href="https://t.me/fonecc"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
 </p>
 
-## Open-Source Starters & Engineering Labs
+## Open-Source Contributions
 
-Runnable code extracted from real Web3, payment, and AI agent workflows:
+- **[x402-foundation/x402](https://github.com/x402-foundation/x402)** — Merged 4 bug-fix PRs in `@x402/core` and `@x402/mechanisms` (stream cancellation, empty JSON payment-header handling, clearing operator error classification).
+- **[wevm/viem](https://github.com/wevm/viem)** — Merged bug fixes in event log topic filtering and cache-eviction request deduplication.
+
+## Open-Source Tools, Starters & Engineering Labs
+
+Runnable tools and code extracted from real AI agent, payment, and Web3 workflows:
 
 | Repository | Stack | Focus |
 | --- | --- | --- |
+| **[skill-trigger](https://github.com/fonecc/skill-trigger)** | Node.js · CLI | Zero-dependency CLI & Claude Code hook to lint `SKILL.md`, audit token budgets, catch trigger collisions, and diff routing baselines (`npx @fonecc/skill-trigger ./skills --explain`). |
+| **[web3-agent-skills](https://github.com/fonecc/web3-agent-skills)** | Agent Skills · Solidity · Rust | Agent Skills for Solidity security auditing, EVM-to-Solana Anchor migration, and Foundry testing (`npx skills add fonecc/web3-agent-skills`). |
 | **[Solidity-Guide](https://github.com/fonecc/Solidity-Guide)** | Solidity · Foundry | 50-lesson hands-on Solidity & Foundry curriculum with 50 runnable `forge test` projects ([online guide](https://fone.cc/guides/solidity/?utm_source=github&utm_medium=referral&utm_campaign=gh_profile_20261205&utm_content=solidity_guide)). |
 | **[erc4337-agent-wallet-guardrails](https://github.com/fonecc/erc4337-agent-wallet-guardrails)** | Solidity · Foundry | ERC-4337 reference patterns for bounded AI agent wallet permissions and on-chain payment guardrails. |
 | **[stablecoin-webhook-idempotency-starter](https://github.com/fonecc/stablecoin-webhook-idempotency-starter)** | Node.js · MySQL | USDC payment webhook starter on EVM: HMAC-SHA256 verification and idempotent order fulfillment state machine. |
