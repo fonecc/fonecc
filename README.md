@@ -24,10 +24,6 @@ I'm a full-stack developer building Web3 and AI products — from Solidity/Solan
   <a href="https://t.me/fonecc"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
 </p>
 
-## Open-Source Contributions
-
-- **[x402-foundation/x402](https://github.com/x402-foundation/x402)** — Merged 4 bug-fix PRs in `@x402/core` and `@x402/mechanisms` (stream cancellation, empty JSON payment-header handling, clearing operator error classification).
-- **[wevm/viem](https://github.com/wevm/viem)** — Merged bug fixes in event log topic filtering and cache-eviction request deduplication.
 
 ## Open-Source Tools, Starters & Engineering Labs
 
